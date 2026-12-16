@@ -3,6 +3,6 @@ node_modules/
 out/
 .env*
 !.env.example
+!.env.production
 *.tsbuildinfo
 /AGENTS.md
-
